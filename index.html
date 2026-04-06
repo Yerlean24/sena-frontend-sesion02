@@ -13,7 +13,11 @@
           <li>
             <a href="/">Inicio</a>
           </li>
-          <li><a href="https://www.lamborghini.com/es-en/modelos" target="_blank">Modelos</a></li>
+          <li>
+            <a href="https://www.lamborghini.com/es-en/modelos" target="_blank"
+              >Modelos</a
+            >
+          </li>
           <li><a href="/">Sobre Nosotros</a></li>
           <li><a href="/">Contacto</a></li>
         </ul>
@@ -33,11 +37,15 @@
             rendimiento extremo, destacando modelos actuales como el híbrido
             Revuelto, el nuevo Temerario (V8 híbrido) y el Super SUV Urus SE.
           </p>
+          <br>
           <figure>
             <img src="img/AA1CFbc6.jpg" alt="lamborghini Revuelto" />
             <img src="img/hq720.jpg" alt="lamborghini Temerario" />
-            <img src="img/LAMBORGHINI URUS-SE-02.jpg" alt="lamborghini Urus">
-            <img src="img/WhatsApp Image 2026-04-06 at 9.49.02 AM.jpeg" alt="lamborghini">
+            <img src="img/LAMBORGHINI URUS-SE-02.jpg" alt="lamborghini Urus" />
+            <img
+              src="img/WhatsApp Image 2026-04-06 at 9.49.02 AM.jpeg"
+              alt="lamborghini"
+            />
             <figcaption></figcaption>
           </figure>
         </article>
@@ -48,7 +56,57 @@
         <a href="https://www.lamborghini.com/es-en/historia">Historia</a>
       </aside>
     </main>
-
+    <br />
+    <table>
+      <thead>
+        <tr>
+          <th>Modelo</th>
+          <th>Velocidad Maxima (K/H)</th>
+          <th>Precio Aproximado (USD)</th>
+          <th>Tipo de Motor</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Lamborghini Aventador</td>
+          <td>350</td>
+          <td>421,000</td>
+          <td>V12</td>
+        </tr>
+        <tr>
+          <td>Lamborghini Huracán</td>
+          <td>325</td>
+          <td>261,000</td>
+          <td>V10</td>
+        </tr>
+        <tr>
+          <td>Lamborghini Urus</td>
+          <td>305</td>
+          <td>218,000</td>
+          <td>V8 Twin-Turbo</td>
+        </tr>
+        <tr>
+          <td>Lamborghini Sián</td>
+          <td>350</td>
+          <td>3,600,000</td>
+          <td>V12 Híbrido</td>
+        </tr>
+      </tbody>
+    </table>
+    <br>
+    <form action="/enviar" method="post">
+      <li>
+      <label for="nombre">Nombre Completo</label>
+      </li>
+      <input type="text" id="nombre" name="nombre" required />
+      <li>
+      <label for="correo"> Correo Electronico</label>
+      </li>
+      <input type="email" id="correo" name="Correo" required />
+      <li>
+      <button type="submit">Enviar</button>
+      </li>
+    </form>
     <footer>
       <p>© 2026 Portal de Vehiculos Marca Lamborghini</p>
     </footer>
